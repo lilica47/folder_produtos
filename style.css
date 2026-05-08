@@ -1,0 +1,152 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f6f8;
+  color: #222;
+  line-height: 1.6;
+}
+
+.container {
+  width: 90%;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.topo {
+  background: linear-gradient(135deg, #003366, #0066aa);
+  color: white;
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.topo h1 {
+  font-size: 48px;
+  margin-bottom: 15px;
+}
+
+.topo p {
+  font-size: 20px;
+  margin-bottom: 25px;
+}
+
+button {
+  background-color: #ffffff;
+  color: #003366;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 25px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background-color: #dceeff;
+  transform: scale(1.05);
+}
+
+section {
+  padding: 60px 20px;
+}
+
+.sobre {
+  background-color: white;
+  text-align: center;
+}
+
+.sobre h2,
+.produtos h2,
+.tabela h2,
+.contato h2 {
+  color: #003366;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 25px;
+  margin-top: 30px;
+}
+
+.card {
+  background-color: white;
+  padding: 25px;
+  border-radius: 14px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+}
+
+.card h3 {
+  color: #0066aa;
+  margin-bottom: 12px;
+}
+
+.tabela {
+  background-color: #eef3f7;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: white;
+  margin-top: 25px;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+th {
+  background-color: #003366;
+  color: white;
+}
+
+th, td {
+  padding: 15px;
+  border: 1px solid #ddd;
+  text-align: left;
+}
+
+.contato {
+  background-color: white;
+  text-align: center;
+}
+
+.contato button {
+  background-color: #003366;
+  color: white;
+  margin-top: 20px;
+}
+
+#infoContato {
+  margin-top: 20px;
+  font-weight: bold;
+  color: #003366;
+}
+
+footer {
+  background-color: #003366;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+/* Responsivo para celular */
+@media (max-width: 600px) {
+  .topo h1 {
+    font-size: 34px;
+  }
+
+  .topo p {
+    font-size: 16px;
+  }
+}
